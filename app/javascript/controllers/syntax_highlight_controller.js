@@ -1,9 +1,9 @@
 import { Controller } from "@hotwired/stimulus"
-import { highlightAll } from "lexxy"
+import { highlightCode } from "lexxy"
 
 // Connects to data-controller="syntax-highlight"
 export default class extends Controller {
 	connect() {
-		highlightAll()
+		highlightCode(this.element)
 	}
 }
