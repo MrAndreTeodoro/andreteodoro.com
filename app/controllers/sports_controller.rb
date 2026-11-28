@@ -1,4 +1,6 @@
 class SportsController < ApplicationController
+  allow_unauthenticated_access
+
   def index
     # Show all sports overview
     @crossfit_benchmarks = SportActivity.crossfit.benchmarks

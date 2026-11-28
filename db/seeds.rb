@@ -24,61 +24,61 @@ puts "Seeding sport activities - Crossfit..."
 # Sport Activities - Crossfit
 SportActivity.create!([
   # Benchmarks
-  { sport_type: 'crossfit', category: 'benchmark', title: 'Fran', value: '4:32', unit: 'minutes', description: '21-15-9 Thrusters (95lbs) and Pull-ups' },
-  { sport_type: 'crossfit', category: 'benchmark', title: 'Back Squat 1RM', value: '315', unit: 'lbs', description: 'One rep max back squat' },
-  { sport_type: 'crossfit', category: 'benchmark', title: 'Deadlift 1RM', value: '405', unit: 'lbs', description: 'One rep max deadlift' },
-  { sport_type: 'crossfit', category: 'benchmark', title: 'Clean & Jerk 1RM', value: '275', unit: 'lbs', description: 'One rep max clean and jerk' },
-  { sport_type: 'crossfit', category: 'benchmark', title: 'Snatch 1RM', value: '225', unit: 'lbs', description: 'One rep max snatch' },
+  { sport_type: 'crossfit', category: 'benchmark', title: 'Fran', value: '4:32', unit: 'minutes', date: Date.new(2025, 1, 15), description: '21-15-9 Thrusters (95lbs) and Pull-ups' },
+  { sport_type: 'crossfit', category: 'benchmark', title: 'Back Squat 1RM', value: '315', unit: 'lbs', date: Date.new(2025, 1, 15), description: 'One rep max back squat' },
+  { sport_type: 'crossfit', category: 'benchmark', title: 'Deadlift 1RM', value: '405', unit: 'lbs', date: Date.new(2025, 1, 15), description: 'One rep max deadlift' },
+  { sport_type: 'crossfit', category: 'benchmark', title: 'Clean & Jerk 1RM', value: '275', unit: 'lbs', date: Date.new(2025, 1, 15), description: 'One rep max clean and jerk' },
+  { sport_type: 'crossfit', category: 'benchmark', title: 'Snatch 1RM', value: '225', unit: 'lbs', date: Date.new(2025, 1, 15), description: 'One rep max snatch' },
 
-  # Results
-  { sport_type: 'crossfit', category: 'result', title: 'Open 24.1', value: '245', unit: 'reps', date: Date.new(2025, 2, 29), personal_record: true, description: 'CrossFit Open workout 24.1' },
-  { sport_type: 'crossfit', category: 'result', title: 'Murph', value: '43:21', unit: 'minutes', date: Date.new(2025, 5, 27), description: 'Memorial Day Murph - 1 mile run, 100 pull-ups, 200 push-ups, 300 squats, 1 mile run' },
-  { sport_type: 'crossfit', category: 'result', title: 'Grace', value: '3:15', unit: 'minutes', date: Date.new(2025, 3, 15), personal_record: true, description: '30 Clean & Jerks for time (135lbs)' },
-  { sport_type: 'crossfit', category: 'result', title: 'Diane', value: '5:48', unit: 'minutes', date: Date.new(2025, 4, 10), description: '21-15-9 Deadlifts (225lbs) and Handstand Push-ups' },
+  # Workouts
+  { sport_type: 'crossfit', category: 'workout', title: 'Open 24.1', value: '245', unit: 'reps', date: Date.new(2025, 2, 28), personal_record: true, description: 'CrossFit Open workout 24.1' },
+  { sport_type: 'crossfit', category: 'workout', title: 'Murph', value: '43:21', unit: 'minutes', date: Date.new(2025, 5, 27), description: 'Memorial Day Murph - 1 mile run, 100 pull-ups, 200 push-ups, 300 squats, 1 mile run' },
+  { sport_type: 'crossfit', category: 'workout', title: 'Grace', value: '3:15', unit: 'minutes', date: Date.new(2025, 3, 15), personal_record: true, description: '30 Clean & Jerks for time (135lbs)' },
+  { sport_type: 'crossfit', category: 'workout', title: 'Diane', value: '5:48', unit: 'minutes', date: Date.new(2025, 4, 10), description: '21-15-9 Deadlifts (225lbs) and Handstand Push-ups' },
 
   # Events
-  { sport_type: 'crossfit', category: 'event', title: 'Local Throwdown', event_name: 'City CrossFit Competition', location: 'Local Box', date: Date.new(2025, 6, 15), description: 'Local competition with 4 WODs' },
-  { sport_type: 'crossfit', category: 'event', title: 'Granite Games', event_name: 'Granite Games Scaled Division', location: 'Minneapolis, MN', date: Date.new(2025, 7, 20), description: 'Regional competition' }
+  { sport_type: 'crossfit', category: 'event', title: 'Local Throwdown', value: 'TBD', unit: 'time', event_name: 'City CrossFit Competition', location: 'Local Box', date: Date.new(2025, 6, 15), description: 'Local competition with 4 WODs' },
+  { sport_type: 'crossfit', category: 'event', title: 'Granite Games', value: 'TBD', unit: 'time', event_name: 'Granite Games Scaled Division', location: 'Minneapolis, MN', date: Date.new(2025, 7, 20), description: 'Regional competition' }
 ])
 
 puts "Seeding sport activities - Hyrox..."
 # Sport Activities - Hyrox
 SportActivity.create!([
   # Benchmarks
-  { sport_type: 'hyrox', category: 'benchmark', title: 'Best Time', value: '1:24:35', unit: 'hours', description: 'Personal best Hyrox finish time (Men Individual)' },
-  { sport_type: 'hyrox', category: 'benchmark', title: 'SkiErg 1000m', value: '3:42', unit: 'minutes', description: 'SkiErg benchmark time' },
-  { sport_type: 'hyrox', category: 'benchmark', title: 'Rowing 1000m', value: '3:28', unit: 'minutes', description: 'Rowing benchmark time' },
-  { sport_type: 'hyrox', category: 'benchmark', title: 'Sled Push', value: '2:15', unit: 'minutes', description: '50m Sled Push (152kg)' },
+  { sport_type: 'hyrox', category: 'benchmark', title: 'Best Time', value: '1:24:35', unit: 'hours', date: Date.new(2025, 1, 15), description: 'Personal best Hyrox finish time (Men Individual)' },
+  { sport_type: 'hyrox', category: 'benchmark', title: 'SkiErg 1000m', value: '3:42', unit: 'minutes', date: Date.new(2025, 1, 15), description: 'SkiErg benchmark time' },
+  { sport_type: 'hyrox', category: 'benchmark', title: 'Rowing 1000m', value: '3:28', unit: 'minutes', date: Date.new(2025, 1, 15), description: 'Rowing benchmark time' },
+  { sport_type: 'hyrox', category: 'benchmark', title: 'Sled Push', value: '2:15', unit: 'minutes', date: Date.new(2025, 1, 15), description: '50m Sled Push (152kg)' },
 
-  # Results
-  { sport_type: 'hyrox', category: 'result', title: 'Hyrox Chicago', value: '1:28:12', unit: 'hours', date: Date.new(2025, 11, 10), personal_record: false, location: 'Chicago, IL', description: 'First Hyrox race - finished strong!' },
-  { sport_type: 'hyrox', category: 'result', title: 'Hyrox Dallas', value: '1:26:45', unit: 'hours', date: Date.new(2025, 9, 15), personal_record: true, location: 'Dallas, TX', description: 'New PR! Improved pacing strategy' },
+  # Workouts
+  { sport_type: 'hyrox', category: 'workout', title: 'Hyrox Chicago', value: '1:28:12', unit: 'hours', date: Date.new(2025, 11, 10), personal_record: false, location: 'Chicago, IL', description: 'First Hyrox race - finished strong!' },
+  { sport_type: 'hyrox', category: 'workout', title: 'Hyrox Dallas', value: '1:26:45', unit: 'hours', date: Date.new(2025, 9, 15), personal_record: true, location: 'Dallas, TX', description: 'New PR! Improved pacing strategy' },
 
   # Events
-  { sport_type: 'hyrox', category: 'event', title: 'Hyrox World Championships', event_name: 'Hyrox World Championships', location: 'Nice, France', date: Date.new(2025, 5, 24), description: 'Qualified for World Championships!' },
-  { sport_type: 'hyrox', category: 'event', title: 'Hyrox Boston', event_name: 'Hyrox Boston', location: 'Boston, MA', date: Date.new(2025, 3, 8), description: 'Training race before Worlds' }
+  { sport_type: 'hyrox', category: 'event', title: 'Hyrox World Championships', value: 'TBD', unit: 'time', event_name: 'Hyrox World Championships', location: 'Nice, France', date: Date.new(2025, 5, 24), description: 'Qualified for World Championships!' },
+  { sport_type: 'hyrox', category: 'event', title: 'Hyrox Boston', value: 'TBD', unit: 'time', event_name: 'Hyrox Boston', location: 'Boston, MA', date: Date.new(2025, 3, 8), description: 'Training race before Worlds' }
 ])
 
 puts "Seeding sport activities - Running..."
 # Sport Activities - Running
 SportActivity.create!([
   # Benchmarks
-  { sport_type: 'running', category: 'benchmark', title: '5K PR', value: '21:34', unit: 'minutes', description: 'Personal record 5K time' },
-  { sport_type: 'running', category: 'benchmark', title: '10K PR', value: '45:22', unit: 'minutes', description: 'Personal record 10K time' },
-  { sport_type: 'running', category: 'benchmark', title: 'Half Marathon PR', value: '1:42:18', unit: 'hours', description: 'Personal record half marathon' },
-  { sport_type: 'running', category: 'benchmark', title: 'Marathon PR', value: '3:35:42', unit: 'hours', description: 'Personal record marathon' },
-  { sport_type: 'running', category: 'benchmark', title: 'Mile PR', value: '6:15', unit: 'minutes', description: 'Personal record mile time' },
+  { sport_type: 'running', category: 'benchmark', title: '5K PR', value: '21:34', unit: 'minutes', date: Date.new(2025, 1, 15), description: 'Personal record 5K time' },
+  { sport_type: 'running', category: 'benchmark', title: '10K PR', value: '45:22', unit: 'minutes', date: Date.new(2025, 1, 15), description: 'Personal record 10K time' },
+  { sport_type: 'running', category: 'benchmark', title: 'Half Marathon PR', value: '1:42:18', unit: 'hours', date: Date.new(2025, 1, 15), description: 'Personal record half marathon' },
+  { sport_type: 'running', category: 'benchmark', title: 'Marathon PR', value: '3:35:42', unit: 'hours', date: Date.new(2025, 1, 15), description: 'Personal record marathon' },
+  { sport_type: 'running', category: 'benchmark', title: 'Mile PR', value: '6:15', unit: 'minutes', date: Date.new(2025, 1, 15), description: 'Personal record mile time' },
 
-  # Results
-  { sport_type: 'running', category: 'result', title: 'Chicago Marathon', value: '3:42:15', unit: 'hours', date: Date.new(2025, 10, 13), location: 'Chicago, IL', description: 'Great weather, tough race. Learned a lot!' },
-  { sport_type: 'running', category: 'result', title: 'Turkey Trot 5K', value: '22:05', unit: 'minutes', date: Date.new(2025, 11, 28), description: 'Post-Thanksgiving fun run' },
-  { sport_type: 'running', category: 'result', title: 'Rock \'n\' Roll Half Marathon', value: '1:45:30', unit: 'hours', date: Date.new(2025, 8, 20), location: 'San Diego, CA', description: 'Hot day but finished strong' },
-  { sport_type: 'running', category: 'result', title: 'Parkrun 5K', value: '21:58', unit: 'minutes', date: Date.new(2025, 12, 7), description: 'Saturday morning run with the crew' },
+  # Workouts
+  { sport_type: 'running', category: 'workout', title: 'Chicago Marathon', value: '3:42:15', unit: 'hours', date: Date.new(2025, 10, 13), location: 'Chicago, IL', description: 'Great weather, tough race. Learned a lot!' },
+  { sport_type: 'running', category: 'workout', title: 'Turkey Trot 5K', value: '22:05', unit: 'minutes', date: Date.new(2025, 11, 28), description: 'Post-Thanksgiving fun run' },
+  { sport_type: 'running', category: 'workout', title: 'Rock \'n\' Roll Half Marathon', value: '1:45:30', unit: 'hours', date: Date.new(2025, 8, 20), location: 'San Diego, CA', description: 'Hot day but finished strong' },
+  { sport_type: 'running', category: 'workout', title: 'Parkrun 5K', value: '21:58', unit: 'minutes', date: Date.new(2025, 12, 7), description: 'Saturday morning run with the crew' },
 
   # Events
-  { sport_type: 'running', category: 'event', title: 'Boston Marathon', event_name: 'Boston Marathon', location: 'Boston, MA', date: Date.new(2025, 4, 21), description: 'Qualified! BQ-5 minutes. Dream race!' },
-  { sport_type: 'running', category: 'event', title: 'NYC Marathon', event_name: 'TCS New York City Marathon', location: 'New York, NY', date: Date.new(2025, 11, 2), description: 'Running the 5 boroughs' },
-  { sport_type: 'running', category: 'event', title: 'Austin Half Marathon', event_name: 'Austin Half Marathon', location: 'Austin, TX', date: Date.new(2025, 2, 16), description: 'Training race for Boston' }
+  { sport_type: 'running', category: 'event', title: 'Boston Marathon', value: 'TBD', unit: 'time', event_name: 'Boston Marathon', location: 'Boston, MA', date: Date.new(2025, 4, 21), description: 'Qualified! BQ-5 minutes. Dream race!' },
+  { sport_type: 'running', category: 'event', title: 'NYC Marathon', value: 'TBD', unit: 'time', event_name: 'TCS New York City Marathon', location: 'New York, NY', date: Date.new(2025, 11, 2), description: 'Running the 5 boroughs' },
+  { sport_type: 'running', category: 'event', title: 'Austin Half Marathon', value: 'TBD', unit: 'time', event_name: 'Austin Half Marathon', location: 'Austin, TX', date: Date.new(2025, 2, 16), description: 'Training race for Boston' }
 ])
 
 puts "Seeding books..."

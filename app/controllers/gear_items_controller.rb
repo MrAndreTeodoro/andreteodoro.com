@@ -1,4 +1,6 @@
 class GearItemsController < ApplicationController
+  allow_unauthenticated_access
+
   def index
     @categories = GearItem.pluck(:category).uniq.compact.sort
     @selected_category = params[:category]

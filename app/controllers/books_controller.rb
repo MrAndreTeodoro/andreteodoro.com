@@ -1,4 +1,6 @@
 class BooksController < ApplicationController
+  allow_unauthenticated_access
+
   def index
     @categories = Book.pluck(:category).uniq.compact.sort
     @selected_category = params[:category]

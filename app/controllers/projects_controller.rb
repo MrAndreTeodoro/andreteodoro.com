@@ -1,4 +1,6 @@
 class ProjectsController < ApplicationController
+  allow_unauthenticated_access
+
   def index
     @featured_projects = Project.featured.limit(6)
     @types = Project.pluck(:project_type).uniq.compact.sort

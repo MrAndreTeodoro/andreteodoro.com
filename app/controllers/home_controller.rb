@@ -1,4 +1,6 @@
 class HomeController < ApplicationController
+  allow_unauthenticated_access
+
   def index
     # Load data for homepage sections
     @social_links = SocialLink.header_links

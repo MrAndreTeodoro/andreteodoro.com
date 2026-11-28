@@ -24,7 +24,7 @@ class BlogPost < ApplicationRecord
   scope :featured, -> { where(featured: true).published.order(published_at: :desc) }
   scope :recent, -> { published.limit(5) }
   scope :popular, -> { published.order(views_count: :desc).limit(10) }
-  scope :by_year, ->(year) { published.where("EXTRACT(YEAR FROM published_at) = ?", year) }
+  scope :by_year, ->(year) { published.where(published_at: Date.new(year.to_i).all_year) }
 
   # Callbacks
   before_validation :generate_slug, if: -> { slug.blank? && title.present? }

@@ -1,6 +1,16 @@
 require "test_helper"
 
 class BlogPostTest < ActiveSupport::TestCase
+  test "by_year returns published posts from that year only" do
+    post = blog_posts(:published_one)
+    year = post.published_at.year
+
+    assert_includes BlogPost.by_year(year), post
+    assert_includes BlogPost.by_year(year.to_s), post
+    assert_not_includes BlogPost.by_year(year - 1), post
+    assert_not_includes BlogPost.by_year(year), blog_posts(:draft_one)
+  end
+
   test "should be valid with valid attributes" do
     post = BlogPost.new(title: "Test", slug: "test-unique-slug", content: "Test content")
     assert post.valid?
